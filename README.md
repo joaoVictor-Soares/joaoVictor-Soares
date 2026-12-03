@@ -36,16 +36,17 @@ Sou **desenvolvedor júnior** e estudante de **Análise e Desenvolvimento de Sis
 ## 🚀 Projetos em destaque
 
 ### 🏭 Inspeção Automatizada de Peças com IA e IoT
-[![Repositório](https://img.shields.io/badge/ver%20reposit%C3%B3rio-projeto--integrador--4termo-181717?style=flat-square&logo=github)](https://github.com/joaoVictor-Soares/projeto-integrador-4termo)
+[![Repositório](https://img.shields.io/badge/ver%20reposit%C3%B3rio-Sistema__Automatizado__de__Inspecao-181717?style=flat-square&logo=github)](https://github.com/joaoVictor-Soares/Sistema_Automatizado_de_Inspecao_de_Pecas_com_IA_e_IoT)
 
-Projeto integrador do 4º termo: uma solução ponta a ponta para **inspecionar peças em uma esteira pneumática em tempo real** e **desviar automaticamente as reprovadas**.
+Projeto integrador do 4º termo: uma solução ponta a ponta para **inspecionar tampas de garrafa em uma esteira** e **desviar automaticamente as reprovadas** com um cilindro pneumático.
 
-- **CLP Siemens S7-1500** faz o controle determinístico dos sensores e atuadores (sensores ópticos, indutivo, capacitivo e de cor, cilindros e motor).
-- **Raspberry Pi (edge)** roda uma API em **Spring Boot**, conversa com o CLP via **OPC-UA**, aciona a câmera e classifica a peça com um modelo de ML.
-- **App React Native** mostra ao operador a foto, o status da peça e o histórico da produção.
-- Resultados e fotos das peças reprovadas ficam registrados em banco de dados, com o modelo de dados documentado (DER).
+- **ESP8266** controla a esteira e o cilindro, e recebe os comandos de atuação pela porta serial.
+- **Raspberry Pi 4** roda uma API em **Spring Boot**, captura as imagens da webcam USB e coordena a inspeção e a atuação.
+- **Serviço de IA** em **FastAPI** classifica cada peça com um modelo **TensorFlow Lite**, rodando em container **Docker** no PC.
+- **App React Native** mostra ao operador o status e o histórico das peças, e o acionamento manual do cilindro fica restrito ao administrador.
+- As fotos das peças reprovadas são guardadas no **PostgreSQL**, junto com o registro de cada inspeção.
 
-`Java` `Spring Boot` `Raspberry Pi` `OPC-UA` `TensorFlow Lite` `PyTorch` `React Native` `Docker`
+`Java` `Spring Boot` `Raspberry Pi` `ESP8266` `FastAPI` `TensorFlow Lite` `PostgreSQL` `React Native` `Docker`
 
 ### 🎓 Plataforma de Gestão de Capacitação Corporativa
 [![Repositório](https://img.shields.io/badge/ver%20reposit%C3%B3rio-projetoIntegrador--3Semestre-181717?style=flat-square&logo=github)](https://github.com/joaoVictor-Soares/projetoIntegrador-3Semestre)
